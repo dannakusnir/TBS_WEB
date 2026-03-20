@@ -1,16 +1,16 @@
 export const SITE = {
   name: "Temple Beth Sholom",
-  tagline: "A Warm, Vibrant Reform Jewish Community in Rockland County",
+  tagline: "Where Relationships Matter",
   shortName: "TBS",
   url: "https://tbsrockland.org",
 } as const;
 
 export const CONTACT = {
-  address: "JCC Rockland, 450 W Nyack Rd",
+  address: "RJCC Rockland, 450 W Nyack Rd",
   city: "West Nyack",
   state: "NY",
   zip: "10994",
-  fullAddress: "JCC Rockland, 450 W Nyack Rd, West Nyack, NY 10994",
+  fullAddress: "RJCC Rockland, 450 W Nyack Rd, West Nyack, NY 10994",
   phone: "(845) 638-0770",
   email: "info@tbsrockland.org",
 } as const;
@@ -27,14 +27,14 @@ export const SERVICES = {
   shabbat: {
     day: "Friday",
     time: "7:30 PM",
-    location: "JCC Rockland",
+    location: "RJCC Rockland",
     description:
-      "Warm, musical, and welcoming Shabbat services open to everyone.",
+      "Friday night services with Rabbi Doug and Cantor Anna. Music, prayer, and community.",
   },
   torahStudy: {
     day: "Saturday",
     time: "10:00 AM",
-    location: "JCC Rockland / Zoom",
+    location: "RJCC Rockland / Zoom",
     description:
       "Join Rabbi Doug and the community as we explore the weekly Torah portion.",
   },
@@ -52,6 +52,7 @@ export const NAV_ITEMS = [
   { label: "Events", href: "/events" },
   { label: "Watch Live", href: "/watch-live" },
   { label: "Religious School", href: "/religious-school" },
+  { label: "Teen Programming", href: "/teen-programming" },
   { label: "Music & Community", href: "/music-community" },
   { label: "Gallery", href: "/gallery" },
   { label: "Clergy & Staff", href: "/clergy-staff" },

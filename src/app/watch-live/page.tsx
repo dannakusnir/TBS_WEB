@@ -6,11 +6,11 @@ import { SERVICES, SOCIAL } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Watch Live Services",
   description:
-    "Watch Temple Beth Sholom Shabbat services live on Facebook every Friday at 7:30 PM ET. Stream Reform Jewish worship from anywhere in the world.",
+    "Can't make it to TBS this Friday? Watch our Shabbat services live on Facebook every Friday at 7:30 PM ET. Same music, same spirit, wherever you are.",
   openGraph: {
     title: "Watch Live | Temple Beth Sholom",
     description:
-      "Stream our Friday night Shabbat services live on Facebook. Join from anywhere.",
+      "Watch TBS Friday night Shabbat services live on Facebook. Tune in from wherever you are.",
   },
 };
 
@@ -31,14 +31,14 @@ export default function WatchLivePage() {
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-8 py-20 md:py-32 w-full">
           <div className="max-w-2xl">
             <p className="text-tbs-gold-300 text-sm font-medium tracking-[0.2em] uppercase mb-6">
-              Live Stream
+              Tune In
             </p>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold font-[family-name:var(--font-heading)] leading-[1.05] text-white mb-6">
               Watch Our<br />Services Live
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed mb-10 max-w-lg">
-              Join us from anywhere in the world. Our Shabbat services stream
-              live every Friday evening on Facebook.
+              Can't be here in person? We get it. Our Friday night Shabbat services
+              stream live on Facebook so you never have to miss a thing.
             </p>
             <a
               href={SOCIAL.facebook}
@@ -70,9 +70,8 @@ export default function WatchLivePage() {
               Live from TBS
             </h2>
             <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-              When Temple Beth Sholom goes live on Facebook, the stream will
-              appear here automatically. Between services, you can browse our
-              recent videos below.
+              When we go live on Facebook, the stream shows up right here.
+              Between services, scroll through our recent videos below.
             </p>
           </div>
 
@@ -119,11 +118,11 @@ export default function WatchLivePage() {
             </svg>
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-4">
-            Watch Past Services on YouTube
+            Catch Up on YouTube
           </h2>
           <p className="text-lg text-gray-500 max-w-xl mx-auto mb-8">
-            Missed a service? Catch up on past Shabbat services, High Holiday
-            worship, concerts, and more on our YouTube channel.
+            Missed a Friday night? Our YouTube channel has past Shabbat services,
+            High Holiday recordings, concerts, and special events.
           </p>
           <a
             href="https://www.youtube.com/@tbsrockland"
@@ -152,7 +151,7 @@ export default function WatchLivePage() {
                 Every Week
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-8">
-                Live Stream Schedule
+                When We Go Live
               </h2>
 
               <div className="bg-warm-50 rounded-2xl p-6 sm:p-8 mb-8 border border-warm-200">
@@ -211,11 +210,11 @@ export default function WatchLivePage() {
               </div>
 
               <p className="text-gray-600 text-lg leading-relaxed">
-                Whether you are traveling, under the weather, or simply too far
-                away to join in person, our live stream keeps you connected to
-                the TBS community. Every Friday evening, we bring Shabbat to
-                your screen with the same warmth and music you would feel in the
-                room.
+                Whether you are traveling, recovering from a cold, or just too
+                far away this week, our live stream keeps you part of what is
+                happening at TBS. Every Friday evening, Rabbi Doug and Cantor Anna
+                bring Shabbat to your screen with the same music and spirit you
+                would hear in our sanctuary.
               </p>
             </div>
 
@@ -227,21 +226,21 @@ export default function WatchLivePage() {
                 {[
                   {
                     step: "1",
-                    text: "Visit our Facebook page",
+                    text: "Head to our Facebook page",
                     detail:
-                      "Go to facebook.com/TBSNewCityNY a few minutes before the service begins",
+                      "Go to facebook.com/TBSNewCityNY a few minutes before 7:30 PM on Friday",
                   },
                   {
                     step: "2",
-                    text: "Find the live video",
+                    text: "Look for the live video",
                     detail:
-                      "The stream will appear at the top of our page when we go live",
+                      "It will pop up at the top of our page once we start streaming",
                   },
                   {
                     step: "3",
-                    text: "Join the community",
+                    text: "Say hi in the comments",
                     detail:
-                      "Comment, share, and feel the connection from wherever you are",
+                      "We love seeing familiar names pop up. Let us know you are watching.",
                   },
                 ].map((item) => (
                   <div
@@ -278,14 +277,14 @@ export default function WatchLivePage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <p className="text-tbs-gold-500 text-sm font-medium tracking-[0.15em] uppercase mb-4">
-              Follow Along
+              Keep Up With Us
             </p>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-4">
               Stay Connected
             </h2>
             <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-              Follow us on social media to get notified when we go live and
-              never miss a service.
+              Follow us on social media so you know the moment we go live.
+              No more "wait, did I miss it?"
             </p>
           </div>
 
@@ -309,7 +308,7 @@ export default function WatchLivePage() {
                 <p className="font-semibold text-gray-900 group-hover:text-tbs-blue-600 transition-colors">
                   Facebook
                 </p>
-                <p className="text-gray-500 text-sm">Watch live and replay</p>
+                <p className="text-gray-500 text-sm">Live streams and replays</p>
               </div>
             </a>
             <a
@@ -353,8 +352,8 @@ export default function WatchLivePage() {
             Even Better in Person
           </h2>
           <p className="text-blue-200 text-lg mb-8 max-w-2xl mx-auto">
-            The live stream is wonderful, but nothing compares to being in the
-            room. Join us this Friday and feel the warmth for yourself.
+            The live stream is great, but being in the room hits different.
+            Come this Friday and hear Cantor Anna's voice fill the sanctuary for yourself.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

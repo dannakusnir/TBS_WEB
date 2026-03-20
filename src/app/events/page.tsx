@@ -10,11 +10,11 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "Events & Calendar",
   description:
-    "View upcoming events, Shabbat services, Torah study, holiday celebrations, and community programs at Temple Beth Sholom in Rockland County, NY.",
+    "See what is coming up at Temple Beth Sholom in Rockland County, NY. Shabbat services, Torah study, holiday celebrations, concerts, and community programs.",
   openGraph: {
     title: "Events & Calendar | Temple Beth Sholom",
     description:
-      "Upcoming services, classes, holiday celebrations, and community events at TBS Rockland.",
+      "What is happening at TBS Rockland: services, classes, holidays, and community events.",
   },
 };
 
@@ -43,8 +43,8 @@ export default async function EventsPage() {
               What&apos;s<br />Happening
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed max-w-lg">
-              Services, celebrations, classes, and community gatherings. There is
-              always something meaningful happening at TBS.
+              Shabbat services, holiday celebrations, classes, and get-togethers.
+              There is always something going on at TBS.
             </p>
           </div>
         </div>
@@ -189,8 +189,7 @@ export default async function EventsPage() {
               Our Weekly Rhythm
             </h2>
             <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-              These are the regular gatherings that bring us together week after
-              week.
+              The stuff that keeps us coming back, week after week.
             </p>
           </div>
 
@@ -200,21 +199,21 @@ export default async function EventsPage() {
                 title: "Friday Night Shabbat",
                 time: "Fridays at 7:30 PM",
                 description:
-                  "Warm, musical services led by Rabbi Doug and Cantor Anna. Open to everyone.",
+                  "Rabbi Doug and Cantor Anna lead services with live music and real heart. Everyone is invited.",
                 link: "/worship",
               },
               {
                 title: "Torah Study",
                 time: "Saturdays at 10:00 AM",
                 description:
-                  "Explore the weekly Torah portion in a welcoming, discussion-based setting. In person and on Zoom.",
+                  "Dig into the weekly Torah portion together. Good conversation, no prep required. In person and on Zoom.",
                 link: "/torah-study",
               },
               {
                 title: "Religious School",
                 time: "Sundays, 9:00 AM to 12:00 PM",
                 description:
-                  "Engaging Jewish education for children of all ages. Hebrew, Torah, values, and community.",
+                  "Where our kids learn Hebrew, explore Torah, and build real friendships. Ages pre-K through confirmation.",
                 link: "/religious-school",
               },
             ].map((item) => (
@@ -253,8 +252,8 @@ export default async function EventsPage() {
             Want to Know More?
           </h2>
           <p className="text-blue-200 text-lg mb-8 max-w-2xl mx-auto">
-            Have questions about an upcoming event or want to get involved? We
-            would love to hear from you.
+            Questions about an event? Want to help out or just show up?
+            Drop us a line.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

@@ -6,11 +6,11 @@ import { CONTACT } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Religious School",
   description:
-    "Temple Beth Sholom Religious School in Rockland County offers engaging Jewish education for children, including Hebrew, Torah, values, and B'nai Mitzvah preparation. Sunday mornings at JCC Rockland.",
+    "TBS Religious School in Rockland County. K-12 Jewish education with Hebrew, Torah, music, and B'nai Mitzvah preparation at RJCC Rockland. Led by Education Director Shanna Straut.",
   openGraph: {
     title: "Religious School | Temple Beth Sholom",
     description:
-      "Jewish education for children of all ages. Sunday mornings at JCC Rockland, West Nyack, NY.",
+      "K-12 Jewish education at RJCC Rockland, West Nyack, NY. Led by Education Director Shanna Straut.",
   },
 };
 
@@ -60,11 +60,10 @@ export default function ReligiousSchoolPage() {
               Religious<br />School
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed mb-10 max-w-lg">
-              Building Jewish identity, knowledge, and lasting friendships for
-              the next generation.
+              Where kids learn Hebrew, sing in the choir, do community service projects, and make friends they&apos;ll keep for life. Led by Education Director Shanna Straut.
             </p>
             <a
-              href={`mailto:${CONTACT.email}`}
+              href="mailto:sstraut@tbsrockland.org?subject=Religious School Enrollment Inquiry"
               className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full bg-white text-tbs-blue-800 hover:bg-tbs-gold-100 transition-all duration-300 shadow-lg"
             >
               Inquire About Enrollment
@@ -79,39 +78,14 @@ export default function ReligiousSchoolPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
             <div>
               <p className="text-tbs-gold-500 text-sm font-medium tracking-[0.15em] uppercase mb-4">
-                Sunday Mornings
+                Our School
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-8">
-                A Warm, Engaging Jewish Education
+                A Spirited, Creative K–12 Program
               </h2>
 
               <div className="bg-warm-50 rounded-2xl p-6 sm:p-8 mb-8 border border-warm-200">
                 <div className="space-y-5">
-                  <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 rounded-full bg-tbs-gold-100 flex items-center justify-center flex-shrink-0">
-                      <svg
-                        className="w-5 h-5 text-tbs-gold-500"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        strokeWidth={1.5}
-                        stroke="currentColor"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"
-                        />
-                      </svg>
-                    </div>
-                    <div>
-                      <p className="font-semibold text-gray-900 text-lg">
-                        Sundays
-                      </p>
-                      <p className="text-tbs-blue-600 font-bold text-2xl sm:text-3xl font-[family-name:var(--font-heading)]">
-                        9:00 AM to 12:00 PM
-                      </p>
-                    </div>
-                  </div>
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 rounded-full bg-tbs-gold-100 flex items-center justify-center flex-shrink-0">
                       <svg
@@ -135,7 +109,7 @@ export default function ReligiousSchoolPage() {
                     </div>
                     <div>
                       <p className="font-semibold text-gray-900 text-lg">
-                        JCC Rockland
+                        RJCC Rockland
                       </p>
                       <p className="text-gray-500">{CONTACT.fullAddress}</p>
                     </div>
@@ -158,10 +132,10 @@ export default function ReligiousSchoolPage() {
                     </div>
                     <div>
                       <p className="font-semibold text-gray-900 text-lg">
-                        All Ages
+                        Kindergarten through Confirmation
                       </p>
                       <p className="text-gray-500">
-                        Kindergarten through Confirmation
+                        Contact us for current schedule and details
                       </p>
                     </div>
                   </div>
@@ -169,11 +143,7 @@ export default function ReligiousSchoolPage() {
               </div>
 
               <p className="text-gray-600 text-lg leading-relaxed">
-                Our Religious School provides a nurturing environment where
-                children learn about Jewish history, traditions, Hebrew, values,
-                and community. Sunday mornings are filled with meaningful
-                learning, music, and friendship. Every child is seen, valued,
-                and encouraged to grow.
+                This isn&apos;t the religious school you remember from growing up. Shanna Straut, our Education Director, has built a K-12 program that&apos;s hands-on, creative, and actually fun. Kids learn Hebrew, dive into Torah stories, sing with Cantor Anna, and do real tikkun olam projects. Every child is known by name. Every teacher cares.
               </p>
             </div>
 
@@ -235,31 +205,31 @@ export default function ReligiousSchoolPage() {
               Why Families Choose TBS
             </h2>
             <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-              Our school is not just about learning. It is about belonging.
+              Ask any parent and they&apos;ll tell you the same thing: their kids don&apos;t want to miss Sunday school. Here&apos;s why.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-3xl mx-auto">
             {[
               {
-                title: "Small and Personal",
+                title: "They Know Your Kid",
                 description:
-                  "Every child is known by name. Our teachers build real relationships with each student.",
+                  "Small classes, real relationships. The teachers here notice when your child is having a tough day and celebrate when they nail their Hebrew reading.",
               },
               {
-                title: "Joyful Learning",
+                title: "Learning That Sticks",
                 description:
-                  "Music, art, stories, and hands-on activities make Jewish education come alive.",
+                  "Music, art, cooking, field trips. Kids learn Jewish values by doing, not just sitting.",
               },
               {
-                title: "Community Connection",
+                title: "Friends for Life",
                 description:
-                  "Students build friendships that last and feel part of something bigger than themselves.",
+                  "The friendships kids make here carry through B'nai Mitzvah, teen years, and beyond.",
               },
               {
-                title: "Family Involvement",
+                title: "Families Welcome",
                 description:
-                  "Parents are partners in the journey. Family programs bring everyone closer together.",
+                  "Parents aren't just dropping off. Family Shabbats, holiday programs, and community events make it a whole-family experience.",
               },
             ].map((item) => (
               <div
@@ -291,16 +261,10 @@ export default function ReligiousSchoolPage() {
               </h2>
               <div className="space-y-4 text-gray-600 text-lg leading-relaxed">
                 <p>
-                  Becoming a Bar or Bat Mitzvah is one of the most meaningful moments in a
-                  young person&apos;s Jewish journey. At Temple Beth Sholom, we guide each
-                  student with care, warmth, and personal attention as they prepare to lead
-                  the congregation in worship and take their place in the Jewish community.
+                  This is the big one. The day your kid stands on the bimah and leads the congregation. At TBS, we don&apos;t rush through it. Rabbi Doug and Cantor Anna work one-on-one with each student, building their confidence, their Hebrew, and their understanding of what this moment actually means.
                 </p>
                 <p>
-                  Our program blends Hebrew skills, Torah study, and personal growth. Each
-                  student works closely with Rabbi Doug and Cantor Anna to prepare their
-                  Torah and Haftarah portions, and develops a meaningful community service
-                  project that connects Jewish values to real-world action.
+                  Every student also takes on a community service project that connects Torah values to the real world. It&apos;s personal, it&apos;s meaningful, and by the time they lead services, they&apos;re ready.
                 </p>
               </div>
 
@@ -376,8 +340,7 @@ export default function ReligiousSchoolPage() {
             Interested in Enrolling?
           </h2>
           <p className="text-blue-200 text-lg mb-8 max-w-2xl mx-auto">
-            We would love to tell you more about our Religious School and help
-            your family find a home here. Reach out anytime.
+            Have questions? Want to visit a class? Shanna would love to hear from you. Reach out anytime.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
@@ -387,7 +350,7 @@ export default function ReligiousSchoolPage() {
               Call {CONTACT.phone}
             </a>
             <a
-              href={`mailto:${CONTACT.email}`}
+              href="mailto:sstraut@tbsrockland.org?subject=Religious School Inquiry"
               className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full border border-white/40 text-white hover:bg-white/10 transition-all duration-300"
             >
               Email Us

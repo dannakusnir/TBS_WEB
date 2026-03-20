@@ -5,11 +5,11 @@ import { CONTACT } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Temple Beth Sholom in Rockland County, NY. Contact us about membership, religious school, events, or any questions. Located at JCC Rockland, West Nyack.",
+    "Get in touch with Temple Beth Sholom in Rockland County, NY. Ask about membership, Religious School, events, or anything else. Located at RJCC Rockland, West Nyack.",
   openGraph: {
     title: "Contact Us | Temple Beth Sholom",
     description:
-      "Reach out to Temple Beth Sholom. We would love to hear from you.",
+      "Have a question for TBS? We are happy to help. Reach out anytime.",
   },
 };
 
@@ -36,8 +36,8 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed max-w-lg">
-              We would love to hear from you. Whether you have a question, want
-              to learn more, or are ready to join, reach out anytime.
+              Have a question? Thinking about joining? Just want to say hello?
+              We are real people and we are happy to talk.
             </p>
           </div>
         </div>
@@ -53,7 +53,7 @@ export default function ContactPage() {
                 Send a Message
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-8">
-                We Are Here to Help
+                Drop Us a Line
               </h2>
 
               <form
@@ -195,7 +195,7 @@ export default function ContactPage() {
                     <p className="font-semibold text-gray-900 text-lg">
                       {CONTACT.phone}
                     </p>
-                    <p className="text-gray-500 text-sm">Give us a call</p>
+                    <p className="text-gray-500 text-sm">Call the office</p>
                   </div>
                 </a>
 
@@ -222,7 +222,7 @@ export default function ContactPage() {
                     <p className="font-semibold text-gray-900 text-lg">
                       {CONTACT.email}
                     </p>
-                    <p className="text-gray-500 text-sm">Send us an email</p>
+                    <p className="text-gray-500 text-sm">Email us anytime</p>
                   </div>
                 </a>
 
@@ -251,7 +251,7 @@ export default function ContactPage() {
                     <p className="font-semibold text-gray-900 text-lg">
                       {CONTACT.fullAddress}
                     </p>
-                    <p className="text-gray-500 text-sm">Visit us in person</p>
+                    <p className="text-gray-500 text-sm">Come see us at the RJCC</p>
                   </div>
                 </div>
               </div>
@@ -262,9 +262,9 @@ export default function ContactPage() {
                   Office Hours
                 </h3>
                 <div className="space-y-2 text-blue-200">
-                  <p>We are available during regular business hours and always reachable by email.</p>
+                  <p>We are around during regular business hours and always checking email.</p>
                   <p className="text-white font-medium mt-4">
-                    For urgent pastoral needs, please call the office and leave a message.
+                    For urgent pastoral needs, call the office and leave a message. Someone will get back to you.
                   </p>
                 </div>
               </div>

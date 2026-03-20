@@ -28,7 +28,7 @@ export default async function Home() {
             </h1>
 
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed mb-10 max-w-lg">
-              A place where every person is welcomed, every voice matters, and every Shabbat feels like coming home.
+              Walk in as a guest, leave as family. That&apos;s what Shabbat at TBS feels like.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -76,20 +76,16 @@ export default async function Home() {
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
             <div className="order-2 lg:order-1">
-              <p className="text-tbs-gold-500 text-sm font-medium tracking-[0.15em] uppercase mb-4">Our Community</p>
+              <p className="text-tbs-gold-500 text-sm font-medium tracking-[0.15em] uppercase mb-4">Where Relationships Matter</p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 leading-tight mb-6">
-                A Place to<br />Belong
+                This Is<br />TBS
               </h2>
               <div className="space-y-4 text-gray-600 text-lg leading-relaxed">
                 <p>
-                  Temple Beth Sholom is a welcoming Reform Jewish community where people of all
-                  backgrounds come together to worship, learn, and celebrate. Based at JCC Rockland
-                  in West Nyack, we believe in the power of inclusivity, music, and real connection.
+                  We&apos;re a Reform Jewish community at RJCC Rockland in West Nyack. The kind of place where the rabbi might quote the Torah and a boxing metaphor in the same sermon, and where Cantor Anna will find the song in you before you even know it&apos;s there.
                 </p>
                 <p>
-                  Whether you are looking for a spiritual home, want to give your children a strong
-                  Jewish education, or simply want to be part of something warm and meaningful, you
-                  will find your place here.
+                  People come for Shabbat and stay for the friendships. Families join for religious school and end up singing in the choir. That&apos;s just how it works here.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
@@ -122,10 +118,10 @@ export default async function Home() {
           <div className="text-center mb-12">
             <p className="text-tbs-gold-500 text-sm font-medium tracking-[0.15em] uppercase mb-4">Life at TBS</p>
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-4">
-              Experience Jewish Life
+              See What We&apos;re About
             </h2>
             <p className="text-lg text-gray-500 max-w-xl mx-auto">
-              Worship, learn, sing, and grow together.
+              Friday night services, Saturday morning Torah, music that moves you, and a community that shows up for each other.
             </p>
           </div>
 
@@ -154,7 +150,7 @@ export default async function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-4 md:p-5">
                 <h3 className="text-white text-base md:text-xl font-bold font-[family-name:var(--font-heading)] group-hover:text-tbs-gold-300 transition-colors">Music &amp; Choir</h3>
-                <p className="text-white/70 text-sm mt-1 hidden sm:block">Voices of our community</p>
+                <p className="text-white/70 text-sm mt-1 hidden sm:block">Where every voice belongs</p>
               </div>
             </Link>
 
@@ -163,7 +159,7 @@ export default async function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-4 md:p-5">
                 <h3 className="text-white text-base md:text-xl font-bold font-[family-name:var(--font-heading)] group-hover:text-tbs-gold-300 transition-colors">High Holidays</h3>
-                <p className="text-white/70 text-sm mt-1 hidden sm:block">Sacred moments together</p>
+                <p className="text-white/70 text-sm mt-1 hidden sm:block">Our most meaningful days</p>
               </div>
             </Link>
 
@@ -171,8 +167,8 @@ export default async function Home() {
               <Image src="/images/holidays/holidays-7249.jpg" alt="Young people sing together on the bimah during services" fill className="object-cover object-[center_45%] sm:object-[center_40%] md:object-[center_35%] transition-transform duration-700 group-hover:scale-105" sizes="(max-width: 768px) 50vw, 33vw" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-4 md:p-5">
-                <h3 className="text-white text-base md:text-xl font-bold font-[family-name:var(--font-heading)] group-hover:text-tbs-gold-300 transition-colors">Next Generation</h3>
-                <p className="text-white/70 text-sm mt-1 hidden sm:block">Learning and growing</p>
+                <h3 className="text-white text-base md:text-xl font-bold font-[family-name:var(--font-heading)] group-hover:text-tbs-gold-300 transition-colors">Our Kids</h3>
+                <p className="text-white/70 text-sm mt-1 hidden sm:block">Religious school &amp; teen life</p>
               </div>
             </Link>
           </div>
@@ -261,7 +257,7 @@ export default async function Home() {
             Stay in the Loop
           </h2>
           <p className="text-gray-500 text-lg mb-8 max-w-xl mx-auto">
-            Get our weekly newsletter with Shabbat times, upcoming events, and community news delivered straight to your inbox.
+            Our weekly email has Shabbat times, what&apos;s happening this week, and the occasional recipe from a congregant. Sign up. We promise not to overdo it.
           </p>
           <form
             action="MAILCHIMP_ACTION_URL"
@@ -335,7 +331,7 @@ export default async function Home() {
                 </div>
               </div>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                Honest conversations about Jewish life, spirituality, and what it really means to be part of a community. New episodes regularly.
+                Rabbi Doug and guests talk honestly about faith, doubt, life, and everything in between. No sugarcoating, just real conversations.
               </p>
               <div className="bg-warm-100 rounded-2xl p-6 mb-6 border border-warm-200">
                 <p className="text-sm text-gray-500 mb-4">Listen wherever you get your podcasts:</p>
@@ -365,7 +361,7 @@ export default async function Home() {
             Come As You Are
           </h2>
           <p className="text-blue-200 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
-            Whether it is your first Shabbat or your thousandth, there is always room at our table.
+            First Shabbat or five hundredth, there&apos;s always a seat and someone happy to see you.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/join-donate" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full bg-white text-tbs-blue-800 hover:bg-tbs-gold-100 transition-all duration-300 shadow-lg">

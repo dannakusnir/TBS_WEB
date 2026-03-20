@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | Temple Beth Sholom",
   },
   description:
-    "Temple Beth Sholom is a warm, vibrant Reform Jewish community in Rockland County, NY. Join us for Shabbat services, Torah study, music, and community events at JCC Rockland in West Nyack.",
+    "Temple Beth Sholom is a Reform Jewish community in Rockland County, NY. Shabbat services, Torah study, music, and community events at RJCC Rockland in West Nyack. Where relationships matter.",
   keywords: [
     "Temple Beth Sholom",
     "TBS Rockland",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Temple Beth Sholom | Reform Jewish Community in Rockland County",
     description:
-      "A warm, vibrant Reform Jewish community in Rockland County, NY. Shabbat services, Torah study, music programs, and more at JCC Rockland.",
+      "Reform Jewish community in Rockland County, NY. Shabbat services, Torah study, music, and more at RJCC Rockland. Where relationships matter.",
     type: "website",
     locale: "en_US",
     siteName: "Temple Beth Sholom",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Temple Beth Sholom",
     description:
-      "A warm, vibrant Reform Jewish community in Rockland County, NY.",
+      "Reform Jewish community in Rockland County, NY. Where relationships matter.",
   },
   alternates: {
     canonical: "https://tbsrockland.org",
@@ -54,12 +54,12 @@ const jsonLd = {
   name: "Temple Beth Sholom",
   alternateName: "TBS Rockland",
   description:
-    "A warm, vibrant Reform Jewish community in Rockland County, NY. Offering Shabbat services, Torah study, music programs, religious school, and community events.",
+    "A Reform Jewish community in Rockland County, NY. Shabbat services, Torah study, music programs, religious school, and community events. Where relationships matter.",
   url: "https://tbsrockland.org",
   telephone: "(845) 638-0770",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "JCC Rockland, 450 W Nyack Rd",
+    streetAddress: "RJCC Rockland, 450 W Nyack Rd",
     addressLocality: "West Nyack",
     addressRegion: "NY",
     postalCode: "10994",

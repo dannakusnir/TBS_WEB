@@ -42,9 +42,14 @@ export default function Header() {
               height={40}
               className="rounded-full group-hover:scale-105 transition-transform duration-300"
             />
-            <span className="hidden sm:block text-[17px] font-semibold tracking-[-0.01em] font-[family-name:var(--font-heading)] text-tbs-blue-800">
-              Temple Beth Sholom
-            </span>
+            <div className="hidden sm:block">
+              <span className="block text-[17px] font-semibold tracking-[-0.01em] font-[family-name:var(--font-heading)] text-tbs-blue-800">
+                Temple Beth Sholom
+              </span>
+              <span className="block text-[10px] tracking-[0.1em] uppercase text-gray-400 font-medium">
+                Where Relationships Matter
+              </span>
+            </div>
           </Link>
 
           {/* Desktop: CTA + hamburger hidden on xl */}

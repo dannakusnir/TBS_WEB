@@ -6,7 +6,7 @@ import { SITE } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Clergy & Staff",
   description:
-    "Meet the clergy and staff of Temple Beth Sholom in Rockland County, NY. Rabbi Doug Sagal, Cantor Anna Zhar, and our dedicated team serving the Reform Jewish community.",
+    "Meet the people who make TBS what it is. Rabbi Doug Sagal, Cantor Anna Zhar, President Tobi Mathios, Education Director Shanna Straut, and Executive Director Valentina Katsnelson.",
   openGraph: {
     title: "Clergy & Staff | Temple Beth Sholom",
     description:
@@ -53,7 +53,7 @@ export default function ClergyStaffPage() {
         <div className="hero-overlay absolute inset-0" />
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 pb-16 md:pb-20">
           <p className="text-tbs-gold-500 text-sm font-medium tracking-[0.15em] uppercase mb-4">
-            Our Team
+            The People Behind TBS
           </p>
           <h1 className="text-5xl md:text-7xl font-bold font-[family-name:var(--font-heading)] text-white leading-tight">
             Clergy &amp; Staff

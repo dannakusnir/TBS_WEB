@@ -6,46 +6,46 @@ import { CONTACT, DONATE } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Join and Donate",
   description:
-    "Join Temple Beth Sholom, a welcoming Reform Jewish community in Rockland County, NY. Become a member, donate via Zelle (TBSRockland), and support our congregation's programs and services.",
+    "Looking for a Reform Jewish community in Rockland County? Temple Beth Sholom is where real friendships, meaningful Shabbat services, and a caring community are waiting for you. Come see for yourself.",
   openGraph: {
     title: "Join and Donate | Temple Beth Sholom",
     description:
-      "Become a member of our warm Reform Jewish community. Donate via Zelle: TBSRockland.",
+      "Find your place at Temple Beth Sholom. A warm Reform Jewish community in Rockland County where you truly belong.",
   },
 };
 
 const MEMBERSHIP_BENEFITS = [
   {
-    text: "Friday night Shabbat services and all holiday celebrations",
-    detail: "Every week, every season",
+    text: "Friday night Shabbat services with Cantor Anna's beautiful music",
+    detail: "The best way to end the week, together",
   },
   {
     text: "Torah study and adult learning programs",
-    detail: "Grow in knowledge and spirit",
+    detail: "Great conversations and deeper understanding",
   },
   {
     text: "Religious School for your children",
-    detail: "Kindergarten through Confirmation",
+    detail: "Kindergarten through Confirmation, with teachers who truly care",
   },
   {
     text: "High Holiday services",
-    detail: "Rosh Hashanah and Yom Kippur",
+    detail: "Rosh Hashanah and Yom Kippur, the way they should feel",
   },
   {
     text: "Life cycle celebrations and pastoral support",
-    detail: "We walk with you through it all",
+    detail: "We show up for each other, in good times and hard ones",
   },
   {
-    text: "Music programs, including Adult and Children's Choirs and Bands",
-    detail: "Make music with us",
+    text: "Our Adult and Children's Choirs and Bands",
+    detail: "You don't need to be a pro. Just bring your voice",
   },
   {
-    text: "Community events and social gatherings",
-    detail: "Friendships that last a lifetime",
+    text: "Community dinners, social events, and real friendships",
+    detail: "The kind of people who save you a seat",
   },
   {
-    text: "A warm, supportive spiritual home",
-    detail: "You belong here",
+    text: "A place that feels like home",
+    detail: "Because that's exactly what it is",
   },
 ];
 
@@ -66,21 +66,22 @@ export default function JoinDonatePage() {
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-8 py-20 md:py-32 w-full">
           <div className="max-w-2xl">
             <p className="text-tbs-gold-300 text-sm font-medium tracking-[0.2em] uppercase mb-6">
-              Join and Support
+              Come Be Part of This
             </p>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold font-[family-name:var(--font-heading)] leading-[1.05] text-white mb-6">
-              Become Part<br />of Our Family
+              You Have a Place<br />Here With Us
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed mb-10 max-w-lg">
-              Join a warm and vibrant community where everyone belongs. Your
-              membership and generosity help us thrive.
+              We are a community that looks out for one another. When you join
+              TBS, you gain a second family. And when you give, you help us
+              keep the doors open for everyone.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href={`mailto:${CONTACT.email}`}
                 className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full bg-white text-tbs-blue-800 hover:bg-tbs-gold-100 transition-all duration-300 shadow-lg"
               >
-                Inquire About Membership
+                Ask About Joining
               </a>
               <a
                 href="#donate"
@@ -102,18 +103,20 @@ export default function JoinDonatePage() {
                 Membership
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-8">
-                A Home for Your<br />Jewish Journey
+                This Could Be<br />Your Community
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                When you join Temple Beth Sholom, you become part of a caring
-                community that will support you through all of life&apos;s
-                moments. From joyful celebrations to quiet times of need, we are
-                here for each other.
+                People come to TBS for Friday night services and stay because
+                of the people sitting next to them. Whether you are raising a
+                family, looking for meaningful connection, or just want to hear
+                Cantor Anna and the choir on a Friday evening, there is a place
+                for you here. We celebrate together, we grieve together, and
+                everything in between.
               </p>
 
               <div className="bg-warm-50 rounded-2xl p-6 sm:p-8 border border-warm-200">
                 <p className="font-semibold text-gray-900 mb-4">
-                  Ready to join? We would love to hear from you.
+                  Interested? Let&apos;s talk. No pressure, just a conversation.
                 </p>
                 <div className="space-y-3">
                   <a
@@ -165,7 +168,7 @@ export default function JoinDonatePage() {
                       <p className="font-medium text-gray-900">
                         {CONTACT.email}
                       </p>
-                      <p className="text-gray-500 text-sm">Send us an email</p>
+                      <p className="text-gray-500 text-sm">Drop us a note</p>
                     </div>
                   </a>
                 </div>
@@ -174,7 +177,7 @@ export default function JoinDonatePage() {
 
             <div>
               <h3 className="text-2xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-6">
-                Membership Includes
+                What You Get as a Member
               </h3>
               <div className="space-y-3">
                 {MEMBERSHIP_BENEFITS.map((benefit) => (
@@ -232,12 +235,14 @@ export default function JoinDonatePage() {
                 Give
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-8">
-                Support Our Community
+                Help Us Keep This Going
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-8">
-                Your generous support helps us maintain our programs, services,
-                and community activities. Every donation makes a difference and
-                helps us continue welcoming everyone who walks through our doors.
+                Every Friday night, our sanctuary fills with music and warmth.
+                Our Religious School kids learn and grow. Torah study sparks
+                real conversations. None of that happens without people like you
+                pitching in. Your donation, big or small, keeps this community
+                strong for everyone who needs it.
               </p>
 
               {/* Zelle Card */}
@@ -263,8 +268,8 @@ export default function JoinDonatePage() {
                   </h3>
                 </div>
                 <p className="text-blue-200 mb-4">
-                  Send your donation quickly and easily through Zelle using our
-                  tag:
+                  The quickest way to give. Just open Zelle in your banking app
+                  and send to:
                 </p>
                 <div className="bg-white/10 rounded-xl p-6 text-center">
                   <p className="text-sm text-blue-200 mb-2">Zelle Tag</p>
@@ -288,22 +293,22 @@ export default function JoinDonatePage() {
                   {
                     title: "Check by Mail",
                     description:
-                      "Send a check to our office at JCC Rockland, 450 W Nyack Rd, West Nyack, NY 10994.",
+                      "Mail a check to our office at RJCC, 450 W Nyack Rd, West Nyack, NY 10994.",
                   },
                   {
                     title: "Sponsor a Shabbat Kiddush",
                     description:
-                      "Celebrate a simcha or honor a loved one by sponsoring the Kiddush after services.",
+                      "Celebrating a simcha or remembering someone special? Sponsor the Kiddush after Friday night services. It means more than you know.",
                   },
                   {
                     title: "Tribute Gifts",
                     description:
-                      "Honor or remember a loved one with a meaningful tribute donation.",
+                      "Honor someone you love or keep a memory alive with a tribute donation in their name.",
                   },
                   {
                     title: "Legacy Giving",
                     description:
-                      "Ensure the future of TBS by including our community in your estate plans.",
+                      "Help make sure TBS is here for the next generation by including us in your estate plans.",
                   },
                 ].map((item) => (
                   <div
@@ -336,11 +341,12 @@ export default function JoinDonatePage() {
         <div className="absolute inset-0 bg-gradient-to-r from-tbs-blue-900/90 to-tbs-blue-800/80" />
         <div className="relative z-10 mx-auto max-w-4xl px-5 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-white mb-6">
-            Questions? We Are Here.
+            We Would Love to Hear From You
           </h2>
           <p className="text-blue-200 text-lg mb-8 max-w-2xl mx-auto">
-            We would love to tell you more about membership, giving
-            opportunities, or anything else. Reach out anytime.
+            Have questions about membership? Want to learn more about what
+            we do? Just want to say hello? Reach out. We are real people and
+            we are happy to talk.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
@@ -353,7 +359,7 @@ export default function JoinDonatePage() {
               href={`mailto:${CONTACT.email}`}
               className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full border border-white/40 text-white hover:bg-white/10 transition-all duration-300"
             >
-              Email Us
+              Send Us an Email
             </a>
           </div>
         </div>

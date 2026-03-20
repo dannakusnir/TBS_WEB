@@ -6,18 +6,18 @@ import { SERVICES } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Torah Study & Learning",
   description:
-    "Join Rabbi Doug Sagal for weekly Torah study every Shabbat morning at Temple Beth Sholom. Explore the Torah as a living, breathing text with real relevance to our lives. Open to all, no prior knowledge needed.",
+    "Every Shabbat morning, Rabbi Doug Sagal leads a Torah study session that people can't stop coming back to. Join on Zoom, no Hebrew or background needed. Just show up with your curiosity.",
   openGraph: {
     title: "Torah Study & Learning | Temple Beth Sholom",
     description:
-      "Weekly Torah study with Rabbi Doug Sagal. Explore the weekly Torah portion like you have never encountered it. Saturdays at 10 AM via Zoom.",
+      "Weekly Torah study with Rabbi Doug Sagal. People try one session and keep coming back. Saturdays at 10 AM on Zoom. All are welcome.",
   },
 };
 
 const ADULT_LEARNING = [
-  { title: "Jewish Philosophy", description: "Explore the great Jewish thinkers and their ideas." },
-  { title: "Holiday Traditions", description: "Deepen your understanding of Jewish holidays and customs." },
-  { title: "Ethics & Modern Life", description: "Apply ancient Jewish wisdom to the challenges we face today." },
+  { title: "Jewish Philosophy", description: "Dig into the big questions with the great Jewish thinkers. These conversations stay with you long after class ends." },
+  { title: "Holiday Traditions", description: "Go beyond the basics and discover the deeper layers of our holidays and customs." },
+  { title: "Ethics & Modern Life", description: "Real conversations about real dilemmas, guided by thousands of years of Jewish wisdom." },
 ];
 
 export default function TorahStudyPage() {
@@ -41,7 +41,7 @@ export default function TorahStudyPage() {
               Learning<br />Together
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed max-w-lg">
-              Torah study, honest discussion, and Jewish wisdom for everyday life.
+              Honest questions, real conversation, and a Torah that speaks directly to your life. Come see for yourself.
             </p>
           </div>
         </div>
@@ -93,8 +93,7 @@ export default function TorahStudyPage() {
                 Weekly Torah Study
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                Join Rabbi Doug and the community as we explore the weekly Torah portion together.
-                No previous background or knowledge of Hebrew is necessary!
+                Rabbi Doug has a way of pulling meaning from the text that makes you see it completely differently. The discussion is lively, the questions are real, and people who try one session tend to become regulars. No Hebrew or background needed. Just show up.
               </p>
               <div className="bg-warm-50 rounded-2xl p-6 sm:p-8 mb-6 border border-warm-200">
                 <div className="space-y-4">
@@ -118,16 +117,16 @@ export default function TorahStudyPage() {
                     </div>
                     <div>
                       <p className="font-semibold text-gray-900">Via Zoom</p>
-                      <p className="text-gray-500">Join from anywhere</p>
+                      <p className="text-gray-500">Join from your couch, your kitchen, anywhere</p>
                     </div>
                   </div>
                 </div>
               </div>
               <ul className="space-y-2 text-gray-600">
-                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> Open to everyone, no prior knowledge needed</li>
-                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> No knowledge of Hebrew necessary</li>
-                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> Lively discussion and diverse perspectives</li>
-                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> Available via Zoom every Shabbat morning</li>
+                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> Open to everyone, members and non-members alike</li>
+                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> No Hebrew or prior knowledge needed</li>
+                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> Lively back-and-forth with people from all backgrounds</li>
+                <li className="flex items-center gap-2"><span className="text-tbs-mint-500">&#x2713;</span> On Zoom every Shabbat, so you never have to miss it</li>
               </ul>
             </div>
 
@@ -148,7 +147,7 @@ export default function TorahStudyPage() {
                 Special Learning Events
               </h2>
               <div className="space-y-3">
-                {["Guest speakers and scholars", "Holiday learning sessions", "Community discussions and panels"].map((item) => (
+                {["Guest scholars and speakers who bring fresh perspectives", "Holiday deep dives and pre-holiday learning", "Community conversations on the topics that matter most"].map((item) => (
                   <div key={item} className="flex items-center gap-3 p-3 rounded-xl bg-warm-50 border border-warm-100">
                     <div className="w-8 h-8 rounded-full bg-tbs-blue-100 flex items-center justify-center flex-shrink-0">
                       <svg className="w-4 h-4 text-tbs-blue-600" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
@@ -176,13 +175,13 @@ export default function TorahStudyPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-tbs-blue-900/90 to-tbs-blue-800/80" />
         <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-white mb-4">
-            Join This Week&apos;s Study
+            Try One Session
           </h2>
           <p className="text-blue-200 text-lg mb-8">
-            Everyone is welcome. Bring your curiosity.
+            That's all it takes. People come once and keep coming back.
           </p>
           <Link href="/events" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full bg-white text-tbs-blue-800 hover:bg-tbs-gold-100 transition-all duration-300 shadow-lg">
-            View Schedule
+            See When We Meet
           </Link>
         </div>
       </section>

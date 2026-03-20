@@ -4,11 +4,11 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Photo and Video Gallery",
   description:
-    "Browse photos and videos from Temple Beth Sholom, including Shabbat services, holiday celebrations, Purim Shpiels, music performances, Religious School, community events, and Israel Parade.",
+    "Photos and videos from Temple Beth Sholom: Shabbat services, holiday celebrations, Purim Shpiels, concerts, Religious School moments, and community events in Rockland County.",
   openGraph: {
     title: "Gallery | Temple Beth Sholom",
     description:
-      "Photos and videos from our vibrant Reform Jewish community in Rockland County.",
+      "See what life at TBS actually looks like. Photos and videos from our Reform Jewish community in Rockland County.",
   },
 };
 
@@ -188,8 +188,8 @@ export default function GalleryPage() {
               Our Community<br />in Pictures
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed max-w-lg">
-              Moments of joy, prayer, celebration, and togetherness from the
-              life of Temple Beth Sholom.
+              This is what it looks like when our community gets together.
+              Real moments from real people at TBS.
             </p>
           </div>
         </div>
@@ -203,11 +203,11 @@ export default function GalleryPage() {
               Browse
             </p>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-4">
-              Snapshots of Community Life
+              Faces, Moments, Memories
             </h2>
             <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-              From Shabbat services to holiday celebrations, here is what it
-              looks like to be part of TBS.
+              Shabbat services, Purim Shpiels, Hanukkah candle lightings, choir
+              performances, and everything in between.
             </p>
           </div>
 
@@ -255,12 +255,11 @@ export default function GalleryPage() {
             Stay Tuned
           </p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-6">
-            More Photos Coming Soon
+            We Are Always Adding More
           </h2>
           <p className="text-gray-600 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-            We are always capturing new moments from our services, events, and
-            community life. Check back often for new additions, and follow us on
-            social media for the latest.
+            Every Shabbat, every holiday, every event gives us new photos to share.
+            Check back soon, or follow us on social media to see them first.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a

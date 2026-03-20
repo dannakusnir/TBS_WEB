@@ -6,7 +6,7 @@ import { SERVICES, CONTACT, SOCIAL } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Worship & Shabbat Services",
   description:
-    "Join Temple Beth Sholom for warm, musical Shabbat services every Friday at 7:30 PM at JCC Rockland, West Nyack, NY. Inclusive Reform Jewish worship with English and Hebrew liturgy. Watch live on Facebook.",
+    "Shabbat services every Friday at 7:30 PM at RJCC Rockland, West Nyack, NY. Music, prayer, and a community that feels like family. Watch live on Facebook.",
   openGraph: {
     title: "Worship & Shabbat | Temple Beth Sholom",
     description: "Friday night Shabbat services at 7:30 PM. Musical, inclusive, welcoming Reform Jewish worship in Rockland County, NY.",
@@ -14,11 +14,11 @@ export const metadata: Metadata = {
 };
 
 const WHAT_TO_EXPECT = [
-  { text: "Music-filled, participatory services", detail: "Singing, instruments, and joyful prayer" },
-  { text: "Inclusive Reform Judaism", detail: "All are welcome, always" },
-  { text: "Families and children welcome", detail: "Every age belongs here" },
-  { text: "English and Hebrew liturgy", detail: "Accessible to everyone" },
-  { text: "No membership required", detail: "Just come as you are" },
+  { text: "You'll actually want to sing along", detail: "The music is that good. Guitar, piano, choir, and voices all around you" },
+  { text: "Everyone is welcome", detail: "Interfaith, new to Judaism, haven't been in years. No judgment, ever" },
+  { text: "Bring the kids", detail: "They're not just tolerated here, they belong" },
+  { text: "English and Hebrew", detail: "You don't need to know Hebrew. You'll pick it up" },
+  { text: "No membership needed", detail: "Just show up. That's it" },
 ];
 
 export default function WorshipPage() {
@@ -42,7 +42,7 @@ export default function WorshipPage() {
               Experience<br />Shabbat
             </h1>
             <p className="text-lg md:text-xl text-blue-100/90 leading-relaxed mb-10 max-w-lg">
-              Warm, musical, and welcoming. Our Friday night services are a celebration of community, spirit, and song.
+              Friday nights at TBS are when the week melts away. There&apos;s music, there&apos;s prayer, and there&apos;s always someone saving you a seat.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/watch-live" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full bg-white text-tbs-blue-800 hover:bg-tbs-gold-100 transition-all duration-300 shadow-lg">
@@ -146,8 +146,7 @@ export default function WorshipPage() {
               </div>
 
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                Shabbat services are the heart of Temple Beth Sholom. Led by Rabbi Doug Sagal and Cantor Anna Zhar,
-                each Friday evening is a beautiful blend of prayer, music, and togetherness.
+                Rabbi Doug leads with depth and warmth. Cantor Anna fills the room with music you&apos;ll still be humming on Saturday morning. Add the choir, the band, and a congregation that actually sings along, and you&apos;ve got Friday night at TBS.
               </p>
 
               <div className="flex items-center gap-4">
@@ -216,16 +215,16 @@ export default function WorshipPage() {
               Special Worship Experiences
             </h2>
             <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-              Unique and inspiring services that make each Shabbat feel special.
+              Not every Friday night is the same. Sometimes we do Beatles. Sometimes Broadway. Always good.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {[
-              { title: "Musical Shabbat", description: "An uplifting service filled with beautiful melodies and harmonies from our talented musicians and choir." },
-              { title: "Broadway Shabbat", description: "Beloved show tunes woven into our worship. A celebration of both song and spirit." },
-              { title: "Beatles Shabbat", description: "A fun, spirited Shabbat featuring the timeless music of The Beatles alongside our prayers." },
-              { title: "High Holiday Services", description: "Meaningful Rosh Hashanah and Yom Kippur services for the entire community." },
+              { title: "Musical Shabbat", description: "Extra instruments, extra harmonies, extra soul. The band and choir go all out." },
+              { title: "Broadway Shabbat", description: "Your favorite show tunes meet Friday night prayer. People talk about this one all year." },
+              { title: "Beatles Shabbat", description: "Yes, really. Beatles songs woven into Shabbat. It works. Trust us." },
+              { title: "High Holiday Services", description: "Rosh Hashanah and Yom Kippur with the full congregation, choir in white, and meaning you can feel." },
             ].map((service) => (
               <div key={service.title} className="group bg-white rounded-2xl p-6 sm:p-8 border border-gray-100 hover:shadow-lg hover:border-tbs-gold-200 transition-all duration-300">
                 <h3 className="text-xl sm:text-2xl font-bold font-[family-name:var(--font-heading)] text-tbs-blue-800 mb-3 group-hover:text-tbs-blue-600 transition-colors">
@@ -259,7 +258,7 @@ export default function WorshipPage() {
             Join Us This Friday
           </h2>
           <p className="text-blue-200 text-lg mb-8">
-            Everyone is welcome. Just come as you are.
+            No tickets, no dress code, no membership needed. Just walk in.
           </p>
           <Link href="/watch-live" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold rounded-full bg-white text-tbs-blue-800 hover:bg-tbs-gold-100 transition-all duration-300 shadow-lg">
             Watch Services Live
